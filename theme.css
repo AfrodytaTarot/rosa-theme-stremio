@@ -1,0 +1,409 @@
+/* ========== TEMA ROSA PREMIUM PARA STREMIO ========== */
+
+/* Variables de color Rosa */
+:root {
+  --rose-primary: #F1029F;
+  --rose-dark: #C90182;
+  --rose-light: #FF34B3;
+  --rose-glow: #FF69C7;
+  --rose-black: #1A0A14;
+  --rose-dark-bg: #2D0F22;
+  --rose-gray: #4A2A3E;
+  --rose-light-gray: #B0889D;
+  --rose-white: #FFF0F8;
+  --rose-gradient: linear-gradient(135deg, #F1029F 0%, #FF34B3 100%);
+  --rose-gradient-dark: linear-gradient(180deg, rgba(26,10,20,0.98) 0%, rgba(45,15,34,0.95) 100%);
+}
+
+/* Fondo general */
+body {
+  background-color: var(--rose-black) !important;
+  color: var(--rose-white) !important;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(241, 2, 159, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 52, 179, 0.03) 0%, transparent 50%) !important;
+}
+
+/* Header con gradiente rosa */
+.header, 
+.top-bar,
+nav {
+  background: var(--rose-gradient-dark) !important;
+  backdrop-filter: blur(15px) !important;
+  border-bottom: 1px solid rgba(241, 2, 159, 0.2) !important;
+}
+
+/* Logo con brillo rosa */
+.logo img,
+.logo {
+  filter: brightness(0) saturate(100%) invert(14%) sepia(96%) saturate(7480%) hue-rotate(306deg) brightness(95%) contrast(104%) !important;
+  transition: filter 0.3s ease !important;
+}
+
+.logo:hover img,
+.logo:hover {
+  filter: brightness(0) saturate(100%) invert(14%) sepia(96%) saturate(7480%) hue-rotate(306deg) brightness(120%) contrast(104%) drop-shadow(0 0 10px rgba(241, 2, 159, 0.5)) !important;
+}
+
+/* Barra de búsqueda rosa */
+.search-bar input {
+  background-color: rgba(241, 2, 159, 0.1) !important;
+  border: 1px solid rgba(241, 2, 159, 0.3) !important;
+  color: var(--rose-white) !important;
+  border-radius: 25px !important;
+  padding: 10px 20px !important;
+  transition: all 0.4s ease !important;
+  backdrop-filter: blur(5px) !important;
+}
+
+.search-bar input:focus {
+  background-color: rgba(241, 2, 159, 0.2) !important;
+  border-color: var(--rose-primary) !important;
+  box-shadow: 0 0 20px rgba(241, 2, 159, 0.3), 0 0 40px rgba(241, 2, 159, 0.1) !important;
+  outline: none !important;
+}
+
+.search-bar input::placeholder {
+  color: rgba(255, 240, 248, 0.5) !important;
+}
+
+/* Botones principales */
+button, 
+.btn-primary,
+.action-button {
+  background: var(--rose-gradient) !important;
+  border: none !important;
+  border-radius: 25px !important;
+  padding: 12px 24px !important;
+  color: white !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.5px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 4px 15px rgba(241, 2, 159, 0.3) !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+button::before,
+.btn-primary::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: -100% !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent) !important;
+  transition: left 0.5s ease !important;
+}
+
+button:hover::before,
+.btn-primary:hover::before {
+  left: 100% !important;
+}
+
+button:hover,
+.btn-primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(241, 2, 159, 0.5), 0 0 40px rgba(241, 2, 159, 0.2) !important;
+  background: linear-gradient(135deg, #FF1493 0%, #FF34B3 100%) !important;
+}
+
+/* Cards de películas/series */
+.movie-card,
+.series-card,
+.poster-card {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 12px !important;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4) !important;
+  border: 1px solid rgba(241, 2, 159, 0.1) !important;
+}
+
+.movie-card:hover,
+.series-card:hover,
+.poster-card:hover {
+  transform: scale(1.08) translateY(-5px) !important;
+  box-shadow: 0 15px 40px rgba(241, 2, 159, 0.5), 0 0 60px rgba(241, 2, 159, 0.15) !important;
+  border-color: rgba(241, 2, 159, 0.4) !important;
+  z-index: 10 !important;
+}
+
+/* Efecto de brillo en cards */
+.movie-card::after,
+.series-card::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: linear-gradient(180deg, 
+    transparent 50%, 
+    rgba(241, 2, 159, 0.1) 80%, 
+    rgba(241, 2, 159, 0.3) 100%) !important;
+  opacity: 0 !important;
+  transition: opacity 0.4s ease !important;
+  border-radius: 12px !important;
+}
+
+.movie-card:hover::after,
+.series-card:hover::after {
+  opacity: 1 !important;
+}
+
+/* Pósters */
+.poster,
+.movie-poster img {
+  border-radius: 10px !important;
+  transition: filter 0.3s ease !important;
+}
+
+.movie-card:hover .poster,
+.movie-card:hover .movie-poster img {
+  filter: brightness(1.1) saturate(1.2) !important;
+}
+
+/* Títulos de secciones con estilo rosa */
+.section-title,
+h2,
+.category-title {
+  color: var(--rose-white) !important;
+  font-weight: 700 !important;
+  font-size: 1.6rem !important;
+  letter-spacing: -0.5px !important;
+  position: relative !important;
+  padding-left: 15px !important;
+  text-shadow: 0 0 20px rgba(241, 2, 159, 0.3) !important;
+}
+
+.section-title::before,
+h2::before {
+  content: '' !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 4px !important;
+  height: 25px !important;
+  background: var(--rose-gradient) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 0 10px rgba(241, 2, 159, 0.5) !important;
+}
+
+/* Scrollbar personalizada rosa */
+::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--rose-dark-bg) !important;
+  border-radius: 5px !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--rose-dark) 0%, var(--rose-primary) 100%) !important;
+  border-radius: 5px !important;
+  border: 2px solid var(--rose-dark-bg) !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--rose-primary) 0%, var(--rose-light) 100%) !important;
+  box-shadow: 0 0 10px rgba(241, 2, 159, 0.3) !important;
+}
+
+/* Menú lateral */
+.sidebar,
+.side-menu {
+  background-color: var(--rose-dark-bg) !important;
+  border-right: 1px solid rgba(241, 2, 159, 0.15) !important;
+}
+
+.sidebar a,
+.menu-item {
+  color: var(--rose-light-gray) !important;
+  transition: all 0.3s ease !important;
+  border-radius: 8px !important;
+  margin: 4px 8px !important;
+  padding: 10px 15px !important;
+}
+
+.sidebar a:hover,
+.menu-item:hover,
+.menu-item.active {
+  color: var(--rose-white) !important;
+  background: rgba(241, 2, 159, 0.15) !important;
+  box-shadow: 0 0 15px rgba(241, 2, 159, 0.1) !important;
+  border-left: 3px solid var(--rose-primary) !important;
+}
+
+/* Catálogo de continuar viendo */
+.continue-watching {
+  background: linear-gradient(135deg, var(--rose-dark-bg) 0%, var(--rose-black) 100%) !important;
+  border-left: 4px solid var(--rose-primary) !important;
+  box-shadow: 0 0 20px rgba(241, 2, 159, 0.1) !important;
+}
+
+/* Barra de progreso */
+.progress-bar,
+.watched-indicator {
+  background: var(--rose-gradient) !important;
+  box-shadow: 0 0 10px rgba(241, 2, 159, 0.5) !important;
+}
+
+/* Reproductor de video */
+.video-player-overlay {
+  background: rgba(26, 10, 20, 0.95) !important;
+}
+
+/* Animaciones elegantes */
+@keyframes roseFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.movie-card,
+.series-card {
+  animation: roseFadeIn 0.6s ease-out forwards !important;
+}
+
+/* Efecto de carga */
+@keyframes rosePulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(241, 2, 159, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(241, 2, 159, 0.6), 0 0 60px rgba(241, 2, 159, 0.2);
+  }
+}
+
+.loading {
+  animation: rosePulse 2s infinite !important;
+}
+
+/* Badges y etiquetas */
+.badge,
+.tag,
+.rating {
+  background: var(--rose-gradient) !important;
+  color: white !important;
+  border-radius: 20px !important;
+  padding: 4px 12px !important;
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;
+  box-shadow: 0 2px 10px rgba(241, 2, 159, 0.3) !important;
+}
+
+/* Links */
+a {
+  color: var(--rose-light) !important;
+  transition: color 0.3s ease !important;
+}
+
+a:hover {
+  color: var(--rose-glow) !important;
+  text-shadow: 0 0 10px rgba(241, 2, 159, 0.3) !important;
+}
+
+/* Tooltips */
+.tooltip {
+  background: var(--rose-dark-bg) !important;
+  color: var(--rose-white) !important;
+  border: 1px solid rgba(241, 2, 159, 0.3) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 8px 25px rgba(241, 2, 159, 0.2) !important;
+}
+
+/* Catálogo en grid */
+.catalog-grid,
+.discover-grid {
+  gap: 25px !important;
+  padding: 25px !important;
+}
+
+/* Select y dropdowns */
+select,
+.dropdown-menu {
+  background-color: var(--rose-dark-bg) !important;
+  color: var(--rose-white) !important;
+  border: 1px solid rgba(241, 2, 159, 0.3) !important;
+  border-radius: 8px !important;
+}
+
+select option,
+.dropdown-item {
+  background-color: var(--rose-dark-bg) !important;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(241, 2, 159, 0.2) !important;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  background-color: rgba(241, 2, 159, 0.08) !important;
+  border: 1px solid rgba(241, 2, 159, 0.2) !important;
+  color: var(--rose-white) !important;
+  border-radius: 8px !important;
+  padding: 10px 15px !important;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--rose-primary) !important;
+  box-shadow: 0 0 15px rgba(241, 2, 159, 0.2) !important;
+  outline: none !important;
+}
+
+/* Tabs */
+.tab,
+.nav-tab {
+  color: var(--rose-light-gray) !important;
+  border-bottom: 2px solid transparent !important;
+  transition: all 0.3s ease !important;
+}
+
+.tab:hover,
+.tab.active,
+.nav-tab.active {
+  color: var(--rose-white) !important;
+  border-bottom-color: var(--rose-primary) !important;
+}
+
+/* Modal y diálogos */
+.modal-content,
+.dialog {
+  background-color: var(--rose-dark-bg) !important;
+  border: 1px solid rgba(241, 2, 159, 0.2) !important;
+  border-radius: 15px !important;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 40px rgba(241, 2, 159, 0.1) !important;
+}
+
+/* Estados de focus global */
+*:focus {
+  outline-color: var(--rose-primary) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .movie-card:hover,
+  .series-card:hover {
+    transform: scale(1.03) translateY(-3px) !important;
+  }
+  
+  .section-title,
+  h2 {
+    font-size: 1.3rem !important;
+  }
+}

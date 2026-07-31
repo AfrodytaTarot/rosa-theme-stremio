@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Rose Theme - Stremio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #1A0A14 0%, #2D0F22 50%, #1A0A14 100%);
+            color: #FFF0F8;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(241, 2, 159, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            top: -10%;
+            right: -10%;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        body::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 52, 179, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            bottom: -10%;
+            left: -10%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(30px, -30px) scale(1.1); }
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 600px;
+            padding: 60px 40px;
+            position: relative;
+            z-index: 1;
+            background: rgba(45, 15, 34, 0.6);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            border: 1px solid rgba(241, 2, 159, 0.2);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3), 0 0 80px rgba(241, 2, 159, 0.1);
+        }
+        
+        .rose-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        h1 {
+            background: linear-gradient(135deg, #F1029F, #FF34B3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 3em;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+        
+        .subtitle {
+            color: #B0889D;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        p {
+            color: #B0889D;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #F1029F, #FF34B3);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 25px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(241, 2, 159, 0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(241, 2, 159, 0.5);
+        }
+        
+        .version {
+            margin-top: 20px;
+            font-size: 0.85em;
+            color: #4A2A3E;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="rose-icon">🌹</div>
+        <div class="subtitle">Tema Premium para Stremio</div>
+        <h1>Rose Theme</h1>
+        <p>Transforma tu experiencia de Stremio con un elegante diseño en tonos rosa</p>
+        
+        <a href="stremio://addon?url=https://AfrodytaTarot.github.io/rosa-theme-stremio/manifest.json" class="btn">
+            🌸 Instalar en Stremio
+        </a>
+        
+        <div class="version">Versión 1.0.0 • Hecho con 💖</div>
+    </div>
+</body>
+</html>

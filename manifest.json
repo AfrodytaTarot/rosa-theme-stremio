@@ -1,0 +1,15 @@
+{
+  "id": "com.rose.theme.stremio",
+  "version": "1.0.0",
+  "name": "🌸 Rose Theme",
+  "description": "Transforma Stremio con un elegante tema rosa premium",
+  "logo": "https://i.imgur.com/rosa-icon.png",
+  "resources": ["stream", "meta"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": [],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  }
+}
